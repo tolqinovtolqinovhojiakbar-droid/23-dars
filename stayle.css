@@ -1,0 +1,360 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1444px;
+    margin: 0 auto;
+}
+.nav__wrapper{
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    padding-top:35px ;
+}
+.header{
+    z-index: 1;
+    position: sticky;
+    top: 0;
+    background-color: rgba(255, 255, 255, 0.578);
+    backdrop-filter: blur(12);
+    border-bottom: px solid rgba(0, 0, 0, 0.431);
+}
+.hero__inf{
+    position: absolute;
+    bottom: -100px;
+    left: 150px;
+    background-color: rgba(249, 246, 246, 0.976);
+    width:731px;
+    padding: 30px 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.hero__type{
+    margin-left: 32px;
+}
+.hero__home{
+    margin-left: 80px;
+}
+.hero__price{
+    margin-left: 100px;
+}
+
+
+.hero__info-001{
+    display: flex;
+    gap: 15px;
+}
+.hero__bnt{
+  padding: 18px 48px;
+  background-color:rgba(105, 185, 157, 1) ;
+  border: none;
+}
+
+.hero__home{
+    display: flex;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.nav__list{
+   display: flex;
+}
+.nav__ul{
+    gap: 48px;
+    display: flex;
+    margin-left: 300px;
+}
+.sing{
+    cursor: pointer;
+  color: rgba(105, 185, 157, 1);
+  border: none;
+  font-size: 16px;
+  background-color: rgba(60, 60, 60, 0.162);
+  padding: 16px 48px;
+}
+.nav__btns{
+    cursor: pointer;
+    gap: 100px;
+}
+.login{
+    cursor: pointer;
+    background-color: rgba(105, 185, 157, 1);
+    border: none;
+    padding: 16px 48px;
+    font-size: 16px;
+}
+.hero__real{
+    padding-left: 10px;
+    color: rgba(105, 185, 157, 1);
+}
+.hero__for{
+    padding-top: 32px;
+   font-size: 62px;
+   padding-bottom: 24px;
+}
+.hero__wrapper{
+    position: relative;
+    align-items: center;
+    display: flex;
+    padding-top: 152px;
+    padding-left: 124px;
+}
+.hero__info{
+    font-size: 17px;
+}
+body{
+    background-color: rgba(245, 245, 245, 1);
+
+}
+.hero__inf{
+    display: flex;
+    flex-wrap: wrap;
+    position: absolute;
+    bottom: -150px;
+    left: 150px;
+    background-color: rgba(249, 246, 246, 0.976);
+    width:731px;
+    padding: 30px 10px;
+}
+.hero__bnt{
+    cursor: pointer;
+  padding: 18px 48px;
+  background-color:rgba(105, 185, 157, 1) ;
+  border: none;
+}
+.hero__type{
+    display:flex ;
+}
+.hero__home{
+    display: flex;
+}
+.hedr__dis{
+    margin-left: 140px;
+    color:rgba(105, 185, 157, 1) ;
+}
+.hedr__wrapper{
+    padding-top: 132px;
+}
+
+.hedr__best{
+    margin-left: 122px;
+    font-size: 48px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+.hedr__info{
+    display: flex;
+    margin-right: 90px;
+}
+.info__hedr{
+    font-size: 18px;
+    margin-left: 500px;
+    color:rgba(105, 185, 157, 1)  ;
+}
+.hedr__btn{
+    cursor: pointer;
+    margin-bottom: 10px;
+    padding: 18px 121px;
+    color:rgba(105, 185, 157, 1) ;
+    margin-left: 10px;
+}
+.hedr__our{
+    color:rgba(105, 185, 157, 1) ; ;
+}
+.hedr__bt{
+    cursor: pointer;
+     padding: 18px 121px;
+    background-color:rgba(105, 185, 157, 1) ;
+    color: white;
+    border: none;
+    margin-left: 10px;
+}
+.hedr__price{
+    padding-bottom: 32px;
+  display: flex;
+  padding-right: 100px;
+}
+span{
+    color:rgba(105, 185, 157, 1) ;
+}
+.cards{
+    display: flex;
+}
+.card__img{
+    padding-top: 16px;
+    padding-left: 16px
+}
+.card__asri{
+    font-size: 24px;
+    margin-left: 16px;
+    padding-top: 8px;
+}
+.card__jawa{
+    padding-left:16px ;
+    padding-top: 8px;
+    padding-bottom: 16px;
+}
+.card{ 
+    margin-top: 64px;
+    background-color: rgba(68, 68, 68, 0.11);
+    width: 376px;
+}
+.our__wrapper{
+    margin-left:100px;
+    margin-top: 108px;
+}
+.our__info{
+    padding-top: 16px;
+    padding-bottom: 48px;
+    font-size: 48px;
+}
+.our__tabel{
+    padding-bottom: 16px;
+    padding-top: 16px;
+    font-size: 28px;
+}
+.enjoy{
+    font-size: 16px;
+}
+.info__ours{
+    margin-right: 400px;
+    gap: 52px;
+    padding-top: 68px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.price__{
+    position: absolute;
+    top: 410px;
+    left: 185px;
+    width: 515px;
+    padding: 12px 32px;
+    font-size: 18px;
+    background-color: rgba(253, 253, 253, 0.957);
+    display: flex;
+    
+}
+.usb{
+    padding-top: 50px;
+     color:rgba(105, 185, 157, 1) ;
+}
+.how{
+    padding-top: 16px;
+    padding-bottom: 20px;
+    margin-right: 100px;
+    font-size: 48px;
+}
+.price__btn{
+    cursor: pointer;
+    margin-top: 90px;
+    padding: 18px 48px;
+    background-color:rgba(105, 185, 157, 1) ;
+    color: white;
+    border: none;
+}
+.price__wrapper{
+    margin-top: 260px;
+    margin-left:100px ;
+    position: relative;
+    display: flex;
+}
+.people__info{
+    text-align: center;
+    display: flex;
+    margin-right: 200px;
+}
+.people{
+    color:rgba(105, 185, 157, 1) ;
+    font-size: 18px;
+    margin-top: 190px;
+    margin-bottom: 16px;
+    margin-left: 160px;
+}
+.us{
+    color: black;
+    font-size: 48px;
+    margin-left: 155px;
+}
+.people__more{
+    padding-top: 70px;
+    margin-left: 550px;
+}
+.ifno__people{
+    display: flex;
+    padding-top: 24px;
+    padding-right:1111px;
+}
+.it{
+    padding-bottom: 16px;
+    padding-top: 130px;
+    font-size: 19px;
+}
+.people__people{
+    background-color: rgba(84, 83, 83, 0.143);
+    border-radius: 10px;
+    width: 376px;
+    padding-left: 25px;
+    padding-bottom: 10px;
+}
+.people__peopl{
+       border-radius: 10px;
+       background-color: rgba(84, 83, 83, 0.114);
+       width: 376px;
+       padding-left: 25px;
+}
+.people__i{
+    margin-top: 48px;
+    display: flex;
+}
+.inp{
+    padding: 16px 469px 16px 16px;
+}
+.inpb{
+    margin-bottom: 10px;
+     padding: 16px 469px 16px 16px;
+}
+.inpp{
+    padding: 16px 469px 100px 16px;
+}
+.inp__btn{
+    background-color: rgba(105, 185, 157, 1);
+    color: white;
+    border: none ;
+    margin-left: 725px;
+    margin-top: 24px;
+    padding: 18px 246px;
+}
+.form{
+    margin-left: 700px;
+    flex-wrap:wrap ;
+}
+.any{
+    font-size: 48px;
+    margin-bottom: 53px;
+    margin-top: 120px;
+    margin-left: 200px;
+}
+.lets{
+    margin-left: 200px;
+}
+._com{
+    font-size: 24px;
+    margin-top: 34px;
+    margin-left: 200px;
+}
+.class{
+    pointer-events: 900px;
+    font-size: 20px;
+    margin-top: 116px;
+    margin-bottom: 100px;
+    display: flex;
+}
+.inp__wrapper{
+    align-items: center;
+}
+.an{
+    padding-top: px;
+}
